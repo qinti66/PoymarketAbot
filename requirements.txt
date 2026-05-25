@@ -1,0 +1,20 @@
+# Polymarket BTC 5m 套利机器人依赖
+# 安装：pip install -r requirements.txt
+
+# Polymarket CLOB 客户端
+py-clob-client>=0.19.0
+
+# 区块链 & 预言机
+web3>=6.0.0
+
+# 异步网络
+websockets>=12.0
+
+# 环境变量（可选，用.env文件代替export）
+python-dotenv>=1.0.0
+
+# SSL 证书（macOS Python 必须，防止 SSLCertVerificationError）
+certifi>=2024.0.0
+
+# 异步 HTTP（用于 Gamma API slug 查询）
+aiohttp>=3.9.0
